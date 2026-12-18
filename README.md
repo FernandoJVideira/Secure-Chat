@@ -4,9 +4,9 @@ Multi-client chat with a central server, built for the course Tópicos de Segura
 
 ## Team
 
-- João Ferreira
-- Fernando Videira
-- Rodrigo Carreira
+- Fernando Videira ([@FernandoJVideira](https://github.com/FernandoJVideira))
+- João Ferreira ([@JPTRON](https://github.com/JPTRON))
+- Rodrigo Carreira ([@RFCarreira33](https://github.com/RFCarreira33))
 
 ## Features
 
